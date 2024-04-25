@@ -4,7 +4,7 @@ The folder structure in the assets folder for animation files is organized as fo
 assets/
 └── mod_namespace/
     └── player_animation/
-        ├── animation.json
+        ├── waving.json
         └── sasuke.json
 ```
 
