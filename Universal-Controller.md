@@ -1,5 +1,3 @@
-# Universal Controller
-
 The Universal Controller in AnimationJS allows you to define custom animations and control their execution based on various conditions and player actions.
 With the Universal Controller event, scripters can easily add animation controllers to their server scripts, allowing for dynamic animation triggers based on various player actions. This event is very similar to KubeJS' player tick event.
 ```javascript
