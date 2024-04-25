@@ -4,7 +4,7 @@ These methods are available on the player object and allow scripters to trigger 
 
 Used to trigger animations off a server player. This method can be called from any server player object.
 
-### Example Usage:
+Example Usage:
 
 ```javascript
 event.player.triggerAnimation("animationjs:waving")
@@ -16,7 +16,7 @@ event.player.triggerAnimation("animationjs:waving")
 
 Used to trigger animations off a server player with the option for animations to overlap themselves when played.
 
-### Example Usage:
+Example Usage:
 
 ```javascript
 event.player.triggerAnimation("animationjs:waving", true)
@@ -29,7 +29,7 @@ event.player.triggerAnimation("animationjs:waving", true)
 
 Used to trigger animations off the server player with customizable animation data.
 
-### Example Usage:
+Example Usage:
 
 ```javascript
 event.player.triggerAnimation("animationjs:waving", 1, "linear", true, false);
