@@ -39,7 +39,7 @@ AnimationJS.universalController(event => {})
   - `important`: boolean - Whether the animation is important and should override other animations.
 - **Example**:
   ```javascript
-  event.startAnimation("animationjs:walk", 300, "LINEAR", true, false);
+  event.startAnimation("animationjs:walk", 3, "LINEAR", true, false);
   ```
 
 ### event.stopAnimation
@@ -67,7 +67,7 @@ AnimationJS.universalController(event => {
     } else if (event.player.isMoving() && event.player.swingTime <= 0) {
         return event.startAnimation("animationjs:walk", 3, "LINEAR", true, false);
     }
-    if (event.player.swingTime > 0) return event.startAnimation("animationjs:attack", 300, "LINEAR", true, true);
+    if (event.player.swingTime > 0) return event.startAnimation("animationjs:attack", 3, "LINEAR", true, true);
     event.startAnimation("animationjs:idle", 3, "LINEAR", true, false);
 });
 ```
