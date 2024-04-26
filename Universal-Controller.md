@@ -58,14 +58,14 @@ AnimationJS.universalController(event => {})
 AnimationJS.universalController(event => {
     if (event.player.sprinting) {
         if (event.player.swingTime > 0) {
-            return event.startAnimation("animationjs:aggression", 300, "LINEAR", true, true);
+            return event.startAnimation("animationjs:aggression", 3, "LINEAR", true, true);
         }
-        return event.startAnimation("animationjs:sprint", 300, "LINEAR", true, false);
+        return event.startAnimation("animationjs:sprint", 3, "LINEAR", true, false);
     } else if (event.player.isMoving() && event.player.swingTime <= 0) {
-        return event.startAnimation("animationjs:walk", 300, "LINEAR", true, false);
+        return event.startAnimation("animationjs:walk", 3, "LINEAR", true, false);
     }
     if (event.player.swingTime > 0) return event.startAnimation("animationjs:attack", 300, "LINEAR", true, true);
-    event.startAnimation("animationjs:idle", 300, "LINEAR", true, false);
+    event.startAnimation("animationjs:idle", 3, "LINEAR", true, false);
 });
 ```
 
