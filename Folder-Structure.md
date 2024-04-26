@@ -22,7 +22,7 @@ For instance, to play the "walk" animation from the `sasuke.json` file located i
 
 ## PlayerAnimator Animations
 
-PlayerAnimator animations are also stored in JSON files and can be used alongside Geckolib animations. These files typically have the name `animation_name.json`. These will be called by the namespace of the assets folder along with the animation name specified inside the json.
+PlayerAnimator animations are also stored in JSON files and can be used alongside Geckolib animations. These will be called by the namespace of the assets folder along with the animation name specified inside the json.
 
 ## Extra Notes
 
