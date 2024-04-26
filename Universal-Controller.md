@@ -57,7 +57,7 @@ AnimationJS.universalController(event => {})
 ```javascript
 AnimationJS.universalController(event => {
     if (!event.player.sprinting) {
-	event.stopAnimation("animationjs:aggression")
+	event.stopAnimation("animationjs:aggression");
     }
     if (event.player.sprinting) {
         if (event.player.swingTime > 0) {
