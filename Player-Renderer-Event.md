@@ -1,9 +1,5 @@
 The `AnimationJS.playerRenderer` Client Script provides a way to directly hook into the player renderer and execute custom rendering logic allowing modification to how player entities are rendered in-game. Here it shadows the client player tick event to give us the client player and other arguements.
 
-### Custom Rendering Logic
-
-Inside the `event.render` method, you can implement your custom rendering logic using the provided context.
-
 ### renderBodyItem Method
 - Renders an item on the body of a player with customizable position and rotation.
 - Example Usage:
