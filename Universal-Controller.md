@@ -53,7 +53,7 @@ AnimationJS.universalController(event => {})
 - **Parameters**:
   - `animationID`: ResourceLocation - The name of the animation specified in the JSON.
   - `transitionLength`: int - Duration of the transition length in milliseconds.
-  - `easeID`: String - ID of the easing function to use for animation easing from the `dev.kosmx.playerAnim.core.util.Ease` class.
+  - `easeID`: String - ID of the easing function to use for animation easing. All types can be found here - https://easings.net/
   - `firstPersonEnabled`: boolean - Whether the animation should be visible in first-person view.
   - `important`: boolean - Whether the animation is important and should override other animations.
   - `modifiers`: List<String> - List of modifiers to apply to the animation.
