@@ -30,4 +30,7 @@ The name of the Geckolib animation file is not important as long as the animatio
 
 Ensure that the folder structure and file names match your mod's namespace and the specific animation files you intend to use.
 
+## [Download](https://drive.google.com/file/d/1MKte7sy59lLjk_EyNT2wpwnMizMOFE4X/view?usp=sharing) Blockbench Example Project
+
+
 For more information on how to animate the player through blockbench/blender join the official [EmoteCraft Discord](https://discord.com/invite/x22jkxRpsD) or visit the [Official EmoteCraft Wiki](https://kosmx.gitbook.io/emotecraft) page!
