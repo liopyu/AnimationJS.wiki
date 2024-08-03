@@ -10,7 +10,7 @@ assets/
 
 In the `player_animation` folder, you'll find the animation files used for player animations. These files can be either Geckolib or PlayerAnimator JSON files.
 
-## [Download](https://drive.google.com/file/d/1MKte7sy59lLjk_EyNT2wpwnMizMOFE4X/view?usp=sharing) Blockbench Example Project
+## [Download](https://drive.google.com/file/d/1MKte7sy59lLjk_EyNT2wpwnMizMOFE4X/view?usp=sharing) Blockbench Example
 
 ## Geckolib Animations
 
