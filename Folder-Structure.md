@@ -10,6 +10,8 @@ assets/
 
 In the `player_animation` folder, you'll find the animation files used for player animations. These files can be either Geckolib or PlayerAnimator JSON files.
 
+## [Download](https://drive.google.com/file/d/1MKte7sy59lLjk_EyNT2wpwnMizMOFE4X/view?usp=sharing) Blockbench Example Project
+
 ## Geckolib Animations
 
 Geckolib animations are stored in JSON files and can be used with or without Geckolib being installed. If using Geckolib/LioLib, you will be able to render extra bones to the player.
@@ -29,8 +31,6 @@ PlayerAnimator animations are also stored in JSON files and can be used alongsid
 The name of the Geckolib animation file is not important as long as the animations are recognized by their namespace and animation name.
 
 Ensure that the folder structure and file names match your mod's namespace and the specific animation files you intend to use.
-
-## [Download](https://drive.google.com/file/d/1MKte7sy59lLjk_EyNT2wpwnMizMOFE4X/view?usp=sharing) Blockbench Example Project
 
 
 For more information on how to animate the player through blockbench/blender join the official [EmoteCraft Discord](https://discord.com/invite/x22jkxRpsD) or visit the [Official EmoteCraft Wiki](https://kosmx.gitbook.io/emotecraft) page!
