@@ -67,7 +67,7 @@ AnimationJS.playerRenderer(event => {
 - Example Usage:
   ```javascript
   AnimationJS.playerRenderer(event => {
-      event.cancelDefaultRender();
+      event.cancel();
   })
   ```
 
