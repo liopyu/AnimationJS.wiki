@@ -98,5 +98,6 @@ AnimationJS.playerModel(event => {
 		playerModel.leftArm.yRot * 1.5,
 		playerModel.leftArm.zRot * 1.5 - (0.1 * entity.persistentData.runTime)
 	)
+	playerModel.leftSleeve.copyFrom(playerModel.leftArm)
 });
 ```
