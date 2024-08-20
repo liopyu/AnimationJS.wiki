@@ -62,8 +62,8 @@ AnimationJS.playerRenderer(event => {
   - `buffer`: MultiBufferSource - The buffer for rendering.
   - `packedLight`: int - The packed light level.
 
-### cancelDefaultRender Method
-- Used to cancel the default player renderer. This halts the default Minecraft renderer method without disabling AnimationJS' animation render logic.
+### Cancel Default Renderer
+- The event is cancellable with `event.cancel()`. This halts the default Minecraft renderer method without disabling AnimationJS' animation render logic.
 - Example Usage:
   ```javascript
   AnimationJS.playerRenderer(event => {
