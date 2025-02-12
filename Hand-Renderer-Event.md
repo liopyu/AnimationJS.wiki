@@ -1,4 +1,4 @@
-The `handRenderer` event is a **client-side** event that allows modification of how a player's hand and held items are rendered. This event provides various rendering-related parameters that can be used to customize the rendering behavior. Cancelling the event with event.cancel() will make it so the hand is not rendered.
+The `handRenderer` event is a **client-side** event that allows modification of how a player's hand and held items are rendered. This event provides various rendering-related parameters that can be used to customize the rendering behavior. Cancelling the event with `event.cancel()` will make it so the hand is not rendered.
 
 ## Syntax
 
