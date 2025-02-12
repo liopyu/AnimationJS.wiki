@@ -1,5 +1,3 @@
-# Hand Renderer Event
-
 The `handRenderer` event in `AnimationJS` is a **client-side** event that allows modification of how a player's hand and held items are rendered. This event provides various rendering-related parameters that can be used to customize the rendering behavior.
 
 ## Syntax
