@@ -41,12 +41,12 @@ event.player.triggerAnimation("animationjs:waving", 1, "linear", true, false);
 - **firstPersonEnabled**: Boolean - Whether the animation should be visible in first-person view.
 - **important**: Boolean - Whether the animation is important and should override other animations.
 
-### event.triggerAnimation (with part control/modifiers)
+### event.player.triggerAnimation (with part control/modifiers)
 
 - **Description**: Used to trigger animations off a server player with part control and modifiers.
 - **Example Usage**:
   ```javascript
-  event.startAnimation("animationjs:smith", 1, "linear", true, false, ["playeranimatorapi:headposboundcamera"], parts => {
+  event.player.startAnimation("animationjs:smith", 1, "linear", true, false, ["playeranimatorapi:headposboundcamera"], parts => {
     parts.leftArm.setEnabled(false);
   });
   ```
@@ -58,11 +58,11 @@ event.player.triggerAnimation("animationjs:waving", 1, "linear", true, false);
   - `important`: boolean - Whether the animation is important and should override other animations.
   - `modifiers`: List<String> - List of modifiers to apply to the animation.
   - `partsConsumer`: Consumer<PlayerParts> - Consumer to modify player parts such as part visibility, rotation, etc.
-### event.stopAnimation
+### event.player.stopAnimation
 
 - **Description**: Stops a specified animation for the player.
 - **Parameters**:
   - `animationID`: ResourceLocation - The name of the animation to stop.
 - **Example**:
   ```javascript
-  event.stopAnimation("animationjs:walk");
+  event.player.stopAnimation("animationjs:walk");
