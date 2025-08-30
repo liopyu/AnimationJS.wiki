@@ -46,7 +46,7 @@ event.player.triggerAnimation("animationjs:waving", 1, "linear", true, false);
 - **Description**: Used to trigger animations off a server player with part control and modifiers.
 - **Example Usage**:
   ```javascript
-  event.player.startAnimation("animationjs:smith", 1, "linear", true, false, ["playeranimatorapi:headposboundcamera"], parts => {
+  event.player.triggerAnimation("animationjs:smith", 1, "linear", true, false, ["playeranimatorapi:headposboundcamera"], parts => {
     parts.leftArm.setEnabled(false);
   });
   ```
