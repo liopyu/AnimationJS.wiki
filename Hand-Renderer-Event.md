@@ -1,18 +1,16 @@
-The `handRenderer` event is a **client-side** event that allows modification of how a player's hand and held items are rendered. This event provides various rendering-related parameters that can be used to customize the rendering behavior. Cancelling the event with `event.cancel()` will make it so the hand is not rendered.
+The `handRenderer` event is a **client-side** event that fires at the start of each hand's render, before any transforms or rendering occurs. Cancelling the event with `event.cancel()` will prevent that hand from rendering entirely. **For poseStack transformations, use the `armRenderer` event instead**, as transforms applied here occur outside the vanilla push/pop and will not be isolated per hand.
 
 ## Syntax
-
 ```javascript
 AnimationJS.handRenderer(event => {
-    const { player, partialTicks, poseStack, combinedLight, buffer, itemInHandRenderer } = event
+    const { player, hand, partialTicks, poseStack, combinedLight, buffer, itemInHandRenderer } = event
 })
 ```
 
 ## Parameters
-
 The `event` object contains the following properties:
-
 - **`player`** (`Player`): The player whose hand is being rendered.
+- **`hand`** (`String`): Which hand is currently being rendered. Either `"MAIN_HAND"` or `"OFF_HAND"`.
 - **`partialTicks`** (`float`): The partial tick time used for smooth interpolation.
 - **`poseStack`** (`PoseStack`): The matrix stack used for transformations.
 - **`combinedLight`** (`int`): The light value at the render location.
@@ -20,23 +18,18 @@ The `event` object contains the following properties:
 - **`itemInHandRenderer`** (`ItemInHandRenderer`): The renderer for the item in hand.
 
 ## Usage Example
-
-To modify the way the player's hand is rendered, you can transform the `poseStack` or override the rendering behavior:
-
 ```javascript
 AnimationJS.handRenderer(event => {
-    const { poseStack, player } = event
+    const { player, hand } = event
 
-    if (player.isCrouching()) {
-        // Apply a transformation to the hand when the player is crouching
-        poseStack.translate(0, -0.2, 0)
+    if (hand === "OFF_HAND" && player.offHandItem.id === "minecraft:stick") {
+        event.cancel()
     }
 })
 ```
 
 ## Notes
-
 - This event runs **on the client only**.
-- You can use this event to modify the positioning or behavior of the player's hand during rendering.
-- Avoid performance-heavy operations within this event, as it is called every frame.
-
+- Use `event.cancel()` to prevent a specific hand from rendering entirely.
+- **Do not use this event for poseStack transformations** — use `armRenderer` instead, where transforms are properly isolated inside the vanilla push/pop per hand.
+- Avoid performance-heavy operations within this event, as it is called every frame per hand.
